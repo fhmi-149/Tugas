@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EduTrack - Task History</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="logo">
+                <i class="fas fa-tasks"></i>
+                <h1>EduTrack</h1>
+            </div>
+            <nav>
+                <a href="index.html"><i class="fas fa-home"></i> Home</a>
+                <a href="#" class="active"><i class="fas fa-history"></i> History</a>
+            </nav>
+        </header>
+
+        <main>
+            <section class="history-section">
+                <h2>Task History</h2>
+                <div class="history-filters">
+                    <div class="filter-group">
+                        <label for="historySubject">Filter by Subject:</label>
+                      <select id="historySubject">
+    <option value="all">Semua Mata Pelajaran</option>
+    <option value="Sosiologi">Sosiologi</option>
+    <option value="Matematika">Matematika</option>
+    <option value="B. Inggris">B. Inggris</option>
+    <option value="Sejarah">Sejarah</option>
+    <option value="Kimia">Kimia</option>
+    <option value="PPKn">PPKn</option>
+    <option value="BK">BK</option>
+    <option value="Geografi">Geografi</option>
+    <option value="PAI">PAI</option>
+    <option value="Ekonomi">Ekonomi</option>
+    <option value="B. Indonesia">B. Indonesia</option>
+    <option value="Biologi">Biologi</option>
+    <option value="Fisika">Fisika</option>
+    <option value="Informatika">Informatika</option>
+    <option value="Bahasa Jawa">Bahasa Jawa</option>
+    <option value="Seni Tari">Seni Tari</option>
+</select>
+                    
+                    <div class="filter-group">
+                        <label for="historyStatus">Filter by Status:</label>
+                        <select id="historyStatus">
+                            <option value="all">All Status</option>
+                            <option value="completed">Completed</option>
+                            <option value="pending">Pending</option>
+                            <option value="overdue">Overdue</option>
+                        </select>
+                    </div>
+                    
+                    <div class="filter-group">
+                        <label for="historyDate">Filter by Date:</label>
+                        <input type="month" id="historyDate">
+                    </div>
+                </div>
+                
+                <div id="historyContainer" class="history-container">
+                    <!-- History tasks will be loaded here -->
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</html>

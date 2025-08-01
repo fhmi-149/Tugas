@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EduTrack - School Task Manager</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="logo">
+                <i class="fas fa-tasks"></i>
+                <h1>EduTrack</h1>
+            </div>
+            <nav>
+                <a href="#" class="active"><i class="fas fa-home"></i> Home</a>
+                <a href="history.html"><i class="fas fa-history"></i> History</a>
+            </nav>
+        </header>
+
+        <main>
+            <section class="task-form">
+                <h2>Add New Task</h2>
+                <form id="taskForm">
+                    <div class="form-group">
+                        <label for="taskName">Task Name</label>
+                        <input type="text" id="taskName" placeholder="Enter task name" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="subject">Subject</label>
+                       <select id="subject" required>
+    <option value="" disabled selected>Pilih mata pelajaran</option>
+    <option value="Sosiologi">Sosiologi</option>
+    <option value="Matematika">Matematika</option>
+    <option value="B. Inggris">B. Inggris</option>
+    <option value="Sejarah">Sejarah</option>
+    <option value="Kimia">Kimia</option>
+    <option value="PPKn">PPKn</option>
+    <option value="BK">BK</option>
+    <option value="Geografi">Geografi</option>
+    <option value="PAI">PAI</option>
+    <option value="Ekonomi">Ekonomi</option>
+    <option value="B. Indonesia">B. Indonesia</option>
+    <option value="Biologi">Biologi</option>
+    <option value="Fisika">Fisika</option>
+    <option value="Informatika">Informatika</option>
+    <option value="Bahasa Jawa">Bahasa Jawa</option>
+    <option value="Seni Tari">Seni Tari</option>
+</select>
+                    
+                    <div class="form-group">
+                        <label for="dueDate">Due Date</label>
+                        <input type="date" id="dueDate" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="priority">Priority</label>
+                        <select id="priority" required>
+                            <option value="Low">Low</option>
+                            <option value="Medium" selected>Medium</option>
+                            <option value="High">High</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="description">Description</label>
+                        <textarea id="description" rows="3" placeholder="Task details..."></textarea>
+                    </div>
+                    
+                    <button type="submit" class="btn-primary">Add Task</button>
+                </form>
+            </section>
+            
+            <section class="task-list">
+                <div class="section-header">
+                    <h2>Today's Tasks</h2>
+                    <div class="day-filter">
+                        <button class="day-btn active" data-day="all">All</button>
+                        <button class="day-btn" data-day="monday">Mon</button>
+                        <button class="day-btn" data-day="tuesday">Tue</button>
+                        <button class="day-btn" data-day="wednesday">Wed</button>
+                        <button class="day-btn" data-day="thursday">Thu</button>
+                        <button class="day-btn" data-day="friday">Fri</button>
+                        <button class="day-btn" data-day="saturday">Sat</button>
+                        <button class="day-btn" data-day="sunday">Sun</button>
+                    </div>
+                </div>
+                
+                <div id="taskContainer" class="tasks-container">
+                    <!-- Tasks will be loaded here -->
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
